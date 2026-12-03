@@ -23,3 +23,7 @@ In a new bash shell, run
 export $GAZEBO_SIM_RESOURCE_PATH="$PWD/src"
 ros2 run ros_gz_sim create -topic robot_description -name a300
 ```
+Launch the control launch file using:
+```
+ros2 launch control controllers.launch.py
+```

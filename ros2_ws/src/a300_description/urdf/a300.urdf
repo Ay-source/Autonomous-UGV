@@ -525,7 +525,7 @@
   <gazebo>
     <plugin filename="libgz_ros2_control-system.so"
             name="gz_ros2_control::GazeboSimROS2ControlPlugin">
-      <parameters>$(find control)/config/controllers.yaml</parameters>
+      <parameters>/mnt/c/Users/MEE_AY/Documents/Projects/Autonomous-UGV/ros2_ws/src/control/config/controllers.yaml</parameters>
     </plugin>
   </gazebo>
 </robot>
