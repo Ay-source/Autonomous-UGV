@@ -29,3 +29,4 @@ diff_drive_controller:
         position_feedback: true
 
         enable_odom_tf: true
+        use_sim_time: true
