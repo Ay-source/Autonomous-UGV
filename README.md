@@ -1,4 +1,4 @@
-# An uncertainty-aware utonomous-UGV
+# An uncertainty-aware Autonomous-UGV
 This is my project on simulating a fully uncertainty-aware, fully autonomous UGV
 
 Robot used: Husky a300 robot 
